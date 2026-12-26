@@ -1,0 +1,21 @@
+{
+  "name": "Blue 3D Creative Portfolio",
+  "tagline": "A 3d creative portfolio built locally with SharviumX.",
+  "accent": "#38bdf8",
+  "cta": "Get started",
+  "request": "Build a blue 3D creative portfolio for a design studio",
+  "template": {
+    "slug": "portfolio3d",
+    "label": "3D Creative Portfolio",
+    "description": "Immersive portfolio with WebGL backdrop, filterable work grid and contact modal.",
+    "keywords": [
+      "portfolio",
+      "agency",
+      "studio",
+      "creative",
+      "personal site",
+      "3d portfolio"
+    ],
+    "is3D": true
+  }
+}
